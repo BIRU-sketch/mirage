@@ -1,0 +1,37 @@
+MIRAGE  /  ADDIS ABABA 2057
+Windows, macOS and Linux
+
+1. Extract the entire ZIP. Keep the dist folder next to start.mjs.
+2. Install Node.js if needed. We tested Node.js 26.
+   https://nodejs.org/en/download
+3. Open a terminal in the MIRAGE folder containing this file.
+   Windows    Open the folder in File Explorer. Type cmd in the address
+              bar and press Enter.
+   macOS      Open Terminal, type cd followed by a space, drag the folder
+              from Finder into Terminal and press Return.
+   Linux      Right-click inside the folder and choose Open in Terminal,
+              or use cd to enter it.
+4. Run this command and press Enter.
+
+   npm start
+
+The browser opens automatically. You can also open the local link printed
+in the terminal in Chrome, Edge or Chromium. Keep the terminal open while
+playing. Press Ctrl+C there to stop the server when you finish.
+
+If your terminal blocks npm, run node start.mjs instead. If it cannot find
+node, reopen the terminal after installing Node.js. Once Node.js is installed
+you can play offline. All game files are included.
+
+YOUR FIRST FLIGHT
+
+Drag to look around. Use W A S D to fly, E to climb and Q to descend.
+Press M for the atlas. Search for CBE, select the bank and press G to visit.
+Aim at an open pavement and press J to walk as Adrian. J returns to flight.
+Press O to inspect Adrian and T to change the time or weather.
+Press ? for help. See CONTROLS.md for the full list.
+
+The game needs WebGL 2. Enable graphics acceleration in your browser.
+For smoother play, press Esc and choose Graphics, then Low.
+
+Credits and data licenses are in dist/NOTICE.txt and dist/licenses/.

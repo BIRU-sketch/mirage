@@ -4,21 +4,19 @@
   "private": true,
   "description": "MIRAGE • Addis Ababa, 2057",
   "type": "module",
-  "main": "desktop/main.cjs",
   "scripts": {
+    "start": "node start.mjs",
     "dev": "vite --host 127.0.0.1 --port 5173 --strictPort",
     "preview": "vite preview --host 127.0.0.1",
     "build": "tsc --noEmit && node scripts/shaders.mjs && vite build && node scripts/world/galleries.mjs --dist",
     "galleries": "node scripts/world/galleries.mjs",
     "sheets": "node scripts/world/sheets.mjs",
-    "start": "npm run build && node scripts/desktop.mjs",
-    "desktop": "node scripts/desktop.mjs --dev",
     "test": "node --test tests/*.test.ts",
-    "desktop:check": "npm run build && node scripts/desktop.mjs --mirage-test",
     "bench": "node scripts/bench.mjs",
     "survey": "node scripts/survey.mjs",
-    "package": "npm run build && node scripts/package.mjs --verify",
-    "shaders": "node scripts/shaders.mjs"
+    "shaders": "node scripts/shaders.mjs",
+    "bundle": "npm run build && node scripts/bundle.mjs",
+    "check:web": "node scripts/verify-local.mjs"
   },
   "devDependencies": {
     "@types/earcut": "^3.0.0",
@@ -28,7 +26,8 @@
     "meshoptimizer": "^1.1.1",
     "playwright-core": "^1.66.1",
     "typescript": "^7.1.2",
-    "vite": "^8.4.5"
+    "vite": "^8.4.5",
+    "yazl": "3.3.1"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^5.3.2",

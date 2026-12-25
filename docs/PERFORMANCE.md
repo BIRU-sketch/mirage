@@ -2,7 +2,7 @@
 
 ## Reference PC and test method
 
-Development measurements on 21 December 2026 used an Intel Core i7-8650U, four physical cores, 7.6 GiB of system RAM and Intel UHD Graphics 620 on Linux. The game uses a WebGL 2 context through ANGLE on Mesa. The repeatable browser tests run the local development build in a separate headless hardware-accelerated Chromium session. The Linux Electron launcher is tested separately. Timings depend on graphics drivers, power, thermals, background load and browser scheduling. Short averages cannot establish sustained 60 FPS.
+Development measurements on 21 December 2026 used an Intel Core i7-8650U, four physical cores, 7.6 GiB of system RAM and Intel UHD Graphics 620 on Linux. The game uses a WebGL 2 context through ANGLE on Mesa. The repeatable browser tests run the local development build in a separate headless hardware-accelerated Chromium session. The desktop launcher was tested separately in earlier builds. Timings depend on graphics drivers, power, thermals, background load and browser scheduling. Short averages cannot establish sustained 60 FPS.
 
 The game uses the native screen pitch for instrument text, the reticle and the atlas. The shaded 3D drawing buffer can change size independently. The buffer reported below is the final size of a sample. On an adaptive setting, its initial size can differ. Frame duration percentiles are intervals between requestAnimationFrame timestamps. Hitch count includes each gap longer than 50 ms. Walking, trains, road traffic, shadows, and atmospheric changes remain active when the drone hovers. The map pauses the 3D loop.
 
@@ -702,4 +702,4 @@ Each view is held still at simulation time 52 s and sampled again at +280 ms and
 | Gefersa | 4.56 | 19.36 |
 | Gefersa in rain | 1.68 | 3.75 |
 
-The 17 tall speculative buildings also passed `node scripts/world/suite-audit.mjs`, covering 762 levels and 2,115 units. The Linux package cached 102 public galleries. Electron validated the local map, location results, all 32 required startup texture names and the aerial layer.
+The 17 tall speculative buildings also passed `node scripts/world/suite-audit.mjs`, covering 762 levels and 2,115 units. The earlier Linux build cached 102 public galleries. Its startup test validated the local map, location results, all 32 required startup texture names and the aerial layer.

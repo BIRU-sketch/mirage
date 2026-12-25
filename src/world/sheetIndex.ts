@@ -1,5 +1,5 @@
 /** Original source paths, explicit top-level dimensions and no
- * dependency on a network decoder in a native desktop session. */
+ * dependency on a network decoder during local play. */
 export const imageSheets:Record<string,[number,number]>={
   '/world/ortho.jpg':[4096,4096],
   '/art/residence.webp':[2048,2048],

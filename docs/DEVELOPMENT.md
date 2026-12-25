@@ -1,6 +1,6 @@
 # MIRAGE · Phase 1 field notes
 
-The current playable perspective is free flight. The map, photo tools, lifts and building entrances all serve that same perspective.
+These notes cover the free-flight phase. For the current game, including walking and character inspection, see the [launch guide](../README.md) and [controls](CONTROLS.md).
 
 ## Development queue
 
@@ -15,7 +15,7 @@ The current playable perspective is free flight. The map, photo tools, lifts and
 - [x] Give residential buildings a shared furnished layout that adapts to the surveyed outline. Align functional doorways with the exterior.
 - [x] Implement shared stairs and working lifts. Keep the drone in the world while travelling between floors.
 - [ ] Design distinct publicly visitable interiors for major landmarks. Track what is informed by public photography, what is inferred and what belongs to 2057.
-- [ ] Inspect the routes at multiple times of day and quality levels. Recheck automated tests and the packaged Linux application.
+- [ ] Inspect the routes at multiple times of day and quality levels. Recheck automated tests and the game served from the extracted web ZIP.
 
 ## Public interiors in the current build
 

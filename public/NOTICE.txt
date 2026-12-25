@@ -91,8 +91,7 @@ https://polyhaven.com/a/cobblestone_square
 https://polyhaven.com/a/rocks_ground_08
 
 See licenses/COMPONENTS.txt for Three.js, Earcut, Lucide, Manrope,
-Noto Sans Ethiopic and IBM Plex Mono. Desktop packages include Electron
-and Chromium notices in the application folder.
+Noto Sans Ethiopic and IBM Plex Mono.
 
 Celestial data
 

@@ -6,7 +6,7 @@ Adrian is a fictional 26-year-old detective. The revised civilian model measures
 
 Press **J** to deploy. Walk with **W**, hold **Z** for a jog, or hold **Shift** to accelerate through a run into a sprint. **Space** jumps from rest or in motion. Press **O** to inspect him. **M** steps through actions and **Shift + M** goes back. From Idle, two presses of **Shift + M** select Run jump, and a third selects Jump. Use **L** for slow motion, **Space** to pause and **.** to advance a single frame. The city and the studio use the same skeleton and foot solver.
 
-[Portrait](previews/adrian-face.png) · [Full length](previews/adrian-full.png) · [Paused running jump in the desktop app](previews/adrian-jump.png)
+[Portrait](previews/adrian-face.png) · [Full length](previews/adrian-full.png) · [Paused running jump](previews/adrian-jump.png)
 
 ## Character construction
 

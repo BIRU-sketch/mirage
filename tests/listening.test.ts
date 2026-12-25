@@ -6,8 +6,7 @@ import {Basins} from '../src/world/basins.ts'
 import {SoundField,places,type Listener} from '../src/world/listening.ts'
 import {Network} from '../src/world/network.ts'
 import {pitches} from '../src/world/trades.ts'
-import {serve} from '../desktop/serve.cjs'
-import {realpathSync} from 'node:fs'
+import {listen} from '../scripts/local-server.mjs'
 
 const data=(n:string)=>gunzipSync(readFileSync('public/world/'+n+'.bin.gz'))
 const exact=(n:string)=>Uint8Array.from(data(n)).buffer
@@ -38,9 +37,11 @@ test('Aerial audio sampling stays finite across all edges of the city',()=>{
     }
   }
 })
-test('Electron serves each loop with an Ogg MIME type and Opus header',async()=>{
+test('The local server serves each loop with an Ogg MIME type and Opus header',async t=>{
+  const {server,url}=await listen('public',0)
+  t.after(()=>server.close())
   for(const name of places){
-    const r=await serve(realpathSync('public'),new Request('mirage://city/audio/'+name+'.ogg'))
+    const r=await fetch(url+'audio/'+name+'.ogg')
     assert.equal(r.status,200)
     assert.equal(r.headers.get('content-type'),'audio/ogg')
     const bytes=Buffer.from(await r.arrayBuffer())
