@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101517">
+  <title>MIRAGE — Addis Ababa 2057</title>
+  <link rel="icon" href="/mark.svg">
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#101517;color:#fff9f0;font:15px sans-serif}
+    #boot{--progress:.02;position:fixed;inset:0;z-index:30;display:grid;place-content:center;text-align:center;background:#10191b;transition:opacity .72s;isolation:isolate;overflow:hidden}
+    #boot::before,#boot::after{position:absolute;inset:0;z-index:-1;content:''}
+    #boot::before{background:url('/world/chart.webp') center 40%/cover;opacity:.41;filter:sepia(.7);mix-blend-mode:luminosity}
+    #boot::after{background:radial-gradient(ellipse at 50% 106%,#cc814142,#0810147a 47%,#070d11eb 97%),linear-gradient(112deg,#171c2191,#10171a5c)}
+    #boot b{font:550 clamp(41px,6.35vw,105px)/1 Manrope,sans-serif;letter-spacing:.357em;padding-left:.357em;text-shadow:0 3px 23px #0004}
+    #boot .symbol{height:clamp(55px,6.5vw,116px);width:auto;margin:auto auto 1.8rem;filter:drop-shadow(0 3px 24px #ffb35a42)}
+    #boot small{font:500 clamp(10px,1vw,13px)/1.6 Plex,Amharic,monospace;letter-spacing:.24em;color:#ffd094;margin-top:2.16em}
+    #boot [lang=am]{font-family:Amharic,sans-serif;letter-spacing:.11em;font-size:1.15em}
+    .boot-indicator{position:absolute;bottom:10%;width:min(335px,83vw);left:50%;transform:translateX(-50%);color:#f1efeb}
+    #status{font:500 11px/1.5 Plex,monospace;letter-spacing:.124em;text-transform:uppercase}
+    .boot-indicator i{height:2px;display:block;overflow:hidden;margin:17px 0;background:#eae2d328}
+    .boot-indicator i::before{content:'';display:block;height:100%;background:#fcbb70;transform-origin:0 0;transform:scaleX(var(--progress));transition:transform .48s ease}
+    #boot footer{position:absolute;left:15px;right:15px;bottom:15px;font:10px Manrope,sans-serif;letter-spacing:.05em;color:#cacdcf}
+    #boot a{color:inherit;text-decoration-color:#d4dddd88}
+    #boot button{color:#1d1d1d;cursor:pointer;background:#f6c780;border:none;padding:10px 16px;border-radius:8px}
+    @media(max-height:460px){#boot .symbol{display:none}#boot small{margin-top:1em}}
+  </style>
+</head>
+<body>
+  <div id="boot">
+    <svg class="symbol" viewBox="0 0 100 72" fill="#ffc882" aria-hidden="true"><path d="M6 65 37 7h11L17 65zm23 0L60 7h6l29 58H83L63 27 42 65zm24 0 10-19 10 19z"/></svg>
+    <b>MIRAGE</b>
+    <small><span lang="am">አዲስ አበባ</span> &nbsp; / &nbsp; ADDIS ABABA &nbsp; · &nbsp; 2057</small>
+    <div class="boot-indicator">
+      <div id="status" role="status">Preparing the city</div><i></i>
+      <button type="button" hidden>Try again</button>
+    </div>
+    <footer><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a> &nbsp; · &nbsp; Copernicus DEM &amp; Sentinel &nbsp; · &nbsp; CSA / BoFED</footer>
+  </div>
+  <main id="app"></main>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

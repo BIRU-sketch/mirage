@@ -1,0 +1,12 @@
+numpy
+pillow
+osmium
+shapely
+scipy
+rasterio
+mapbox-earcut
+requests
+pyproj
+opencv-python-headless
+pmtiles
+mapbox-vector-tile

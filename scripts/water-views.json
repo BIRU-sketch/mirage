@@ -1,0 +1,146 @@
+[
+  {
+    "id": "water-show",
+    "lens": 62,
+    "hour": 9.27,
+    "preset": "clear",
+    "day": 315,
+    "place": {
+      "name": "Friendship · Water Show",
+      "am": "ወዳጅነት · ፏፏቴ",
+      "view": [
+        -163.31,
+        -4927.16,
+        2.562,
+        -98.5,
+        -9.16
+      ]
+    }
+  },
+  {
+    "id": "night-fountain",
+    "lens": 62,
+    "hour": 18.83,
+    "preset": "clear",
+    "day": 315,
+    "place": {
+      "name": "Friendship · Night Fountain",
+      "am": "ወዳጅነት · የማታ ፏፏቴ",
+      "view": [
+        -166.493,
+        -4907.64,
+        4.75,
+        -49.67,
+        1.83
+      ]
+    }
+  },
+  {
+    "id": "canal",
+    "lens": 61,
+    "hour": 15.44,
+    "preset": "clear",
+    "day": 315,
+    "place": {
+      "name": "Bantyiketu · Canal",
+      "am": "ባንቲይኬቱ · ወንዝ",
+      "view": [
+        -158.3,
+        -3723.7,
+        1.45,
+        -38,
+        -9.48
+      ]
+    }
+  },
+  {
+    "id": "swimming",
+    "lens": 66,
+    "hour": 10.3,
+    "preset": "clear",
+    "day": 315,
+    "place": {
+      "name": "Addis Sport Park · Pool",
+      "am": "አዲስ ስፖርት ፓርክ · ዋና",
+      "view": [
+        1662,
+        -3636,
+        4.94,
+        48,
+        -9
+      ]
+    }
+  },
+  {
+    "id": "open-water",
+    "lens": 67,
+    "hour": 10.482,
+    "preset": "broken",
+    "day": 315,
+    "place": {
+      "name": "Gefersa · Open Water",
+      "am": "ገፈርሳ · ሐይቅ",
+      "view": [
+        -14210,
+        -9975,
+        1.514,
+        128,
+        -22
+      ]
+    }
+  },
+  {
+    "id": "storm",
+    "lens": 67,
+    "hour": 12.353,
+    "preset": "shower",
+    "day": 315,
+    "place": {
+      "name": "Gefersa · Rain",
+      "am": "ገፈርሳ · ዝናብ",
+      "view": [
+        -14210,
+        -9967,
+        1.519,
+        128,
+        -30
+      ]
+    }
+  },
+  {
+    "id": "shallow",
+    "lens": 65,
+    "hour": 16.15,
+    "preset": "clear",
+    "day": 315,
+    "place": {
+      "name": "Upper Gefersa · Shallows",
+      "am": "ገፈርሳ · ዳርቻ",
+      "view": [
+        -13711.9,
+        -11703,
+        1.75,
+        -113,
+        -14
+      ]
+    }
+  },
+  {
+    "id": "reeds",
+    "lens": 63,
+    "hour": 10.2,
+    "preset": "broken",
+    "day": 315,
+    "place": {
+      "name": "Upper Gefersa · Reeds",
+      "am": "ገፈርሳ · ረግረጋማ መሬት",
+      "view": [
+        -13712,
+        -11701,
+        2.68,
+        -119,
+        -12
+      ]
+    }
+  }
+]
